@@ -8,6 +8,8 @@ const nextConfig = {
       },
     ],
   },
+  // OpenTelemetry instrumentation is supported by default in Next.js 15+
+  // No additional configuration needed for instrumentation hook
 }
 
 module.exports = nextConfig
